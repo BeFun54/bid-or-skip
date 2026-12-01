@@ -1,0 +1,18 @@
+# Yerel profil ve kişisel veri — asla commit edilmez
+profile/
+*.profile.yaml
+_test_profile.yaml
+
+# Ortam
+.env
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.pyc
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini

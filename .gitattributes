@@ -1,0 +1,9 @@
+# Tüm metin dosyaları repoda LF olarak saklanır (Windows/macOS/Linux uyumu)
+* text=auto eol=lf
+
+# İkili dosyalar
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.pdf binary

@@ -1,0 +1,152 @@
+# bid-or-skip — örnek profil
+#
+# Bu dosyayı `profile.yaml` olarak kopyala ve kendi verinle doldur.
+# Skill bu dosya olmadan fiyat üretmez.
+#
+# Kurallar:
+#  - `fiyat` ve `gun` zorunlu.
+#  - `kapsam` tek cümle, teslimde kontrol edilebilir olmalı.
+#  - `haric` alanı, alıcının en çok isteyeceği ama fiyata girmeyen şeylerdir.
+
+satici: "Ornek Freelancer"
+para_birimi: TRY
+
+# Profilde paket yoksa veya paket dışı işlerde kullanılır
+saat_ucreti: 500
+
+# Teklif bütçenin bu aralığında olmalı: [alt, üst]
+butce_orani: [0.6, 1.0]
+
+# Bu eşiğin altındaki bütçeye teklif verilmez
+minimum_butce: 500
+
+# Asla kabul edilmeyen iş tipleri (skill bunları görünce VERME der)
+asla:
+  - "captcha"
+  - "captcha çözme"
+  - "rate limit atlatma"
+  - "çoklu hesap yönetimi"
+  - "anti-detect"
+  - "veri kazıma yasağı"
+  - "sahte referans"
+
+paketler:
+
+  - ilan: "Web Sitesi"
+    anahtar_kelimeler: [site, web, kurumsal, landing, tanıtım, sayfa]
+    paketler:
+      - ad: "Temel"
+        fiyat: 500
+        gun: 2
+        kapsam: "Tek sayfa tanıtım sitesi, iletişim formu, WhatsApp butonu"
+        revizyon: 1
+        hizlandirma: { gun: 1, ek: 150 }
+
+      - ad: "Standart"
+        fiyat: 1000
+        gun: 4
+        kapsam: "4 sayfalı kurumsal site (ana sayfa, hakkımızda, hizmetler, iletişim), SEO uyumlu"
+        revizyon: 3
+        hizlandirma: { gun: 2, ek: 200 }
+
+      - ad: "Pro"
+        fiyat: 2000
+        gun: 6
+        kapsam: "7 sayfa, özel tasarım, veri panelleri, yayına alma"
+        revizyon: 5
+        hizlandirma: { gun: 4, ek: 500 }
+        haric: ["yönetim paneli", "ödeme entegrasyonu", "çoklu dil"]
+
+  - ilan: "Mobil Uygulama"
+    anahtar_kelimeler: [mobil, uygulama, app, android, ios, app store]
+    paketler:
+      - ad: "Temel"
+        fiyat: 1500
+        gun: 3
+        kapsam: "WebView dönüşümü veya 1-3 ekranlı tanıtım/araç uygulaması"
+        revizyon: 2
+        hizlandirma: { gun: 2, ek: 500 }
+
+      - ad: "Standart"
+        fiyat: 3500
+        gun: 6
+        kapsam: "4-8 ekran, özel tasarım, veritabanı/API bağlantılı iOS + Android"
+        revizyon: 4
+        hizlandirma: { gun: 4, ek: 1000 }
+
+      - ad: "Pro"
+        fiyat: 7000
+        gun: 10
+        kapsam: "8-15 ekran, kullanıcı girişi, bildirim, kaynak kod"
+        revizyon: 7
+        hizlandirma: { gun: 6, ek: 1800 }
+        haric: ["mağaza yayını", "ödeme entegrasyonu", "yönetim paneli"]
+
+  - ilan: "Otomasyon & Bot"
+    anahtar_kelimeler: [bot, otomasyon, scraper, veri çekme, crawler]
+    paketler:
+      - ad: "Temel"
+        fiyat: 750
+        gun: 2
+        kapsam: "Tek kaynaktan veri çekme + Excel/CSV çıktı"
+        revizyon: 1
+        hizlandirma: { gun: 1, ek: 300 }
+
+      - ad: "Standart"
+        fiyat: 1800
+        gun: 3
+        kapsam: "Görsel arayüzlü bot, filtreleme, çoklu sayfa veri çekme"
+        revizyon: 3
+        hizlandirma: { gun: 2, ek: 500 }
+
+      - ad: "Pro"
+        fiyat: 3500
+        gun: 5
+        kapsam: "Giriş aşamalı, zamanlayıcılı, bildirim destekli tam otomasyon"
+        revizyon: 6
+        hizlandirma: { gun: 3, ek: 800 }
+        haric: ["scraper bakımı", "üçüncü taraf API onayı"]
+
+  - ilan: "Masaüstü Uygulama"
+    anahtar_kelimeler: [masaüstü, exe, windows, program, stok, cari]
+    paketler:
+      - ad: "Temel"
+        fiyat: 900
+        gun: 2
+        kapsam: "Tek ekranlı basit araç / hesaplama programı"
+        revizyon: 2
+
+      - ad: "Standart"
+        fiyat: 2000
+        gun: 4
+        kapsam: "3-5 ekran, veritabanlı işletme programı (stok, cari, müşteri)"
+        revizyon: 4
+
+      - ad: "Pro"
+        fiyat: 5000
+        gun: 7
+        kapsam: "Raporlama, grafik/analiz, Excel/PDF çıktı, şifreli giriş, kaynak kod"
+        revizyon: 10
+
+# Paket dışı ek kalemler — teklife ayrı satır olarak girer
+ek_kalemler:
+  yonetim_paneli: 3500
+  odeme_entegrasyonu: 6000
+  scraper_tek_kaynak: 750
+  coklu_dil: 2500
+  magaza_yayini: 2500
+  aylik_bakim: 1500
+
+portfolyo:
+  - ad: "Hizmet platformu paneli"
+    tur: "demo"
+    not: "Kendi hazırladığım örnek; müşteri projesi değil"
+  - ad: "Eğitim kurumu sitesi"
+    tur: "demo"
+
+# Ton ayarı — teklif yazımında kullanılır
+ton:
+  hitap: "siz"
+  uzunluk: "kısa"
+  emoji: false
+  kendini_anlatma: false
