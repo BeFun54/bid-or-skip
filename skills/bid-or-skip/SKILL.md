@@ -1,6 +1,11 @@
 ---
 name: bid-or-skip
-description: Evaluates a freelance job listing and decides whether to bid, derives the price from the user's own package table, shapes a defensible scope, and drafts a platform-compliant proposal. Use when the user pastes a freelance listing, asks "should I bid on this / bu ilana teklif vermeli miyim", or needs a teklif/proposal/bid text with price and duration.
+description: >-
+  Evaluates a freelance job listing and decides whether to bid, derives the price
+  from the user's own package table, shapes a defensible scope, and drafts a
+  platform-compliant proposal. Use when the user pastes a freelance listing or asks
+  "should I bid on this", "bu ilana teklif vermeli miyim", "teklif yaz", "fiyat ne
+  olmalı" — or needs a proposal with price and duration.
 license: MIT
 ---
 
